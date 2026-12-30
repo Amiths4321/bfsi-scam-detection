@@ -1,0 +1,201 @@
+id,sms_text,label,category,source
+1,"Dear consumer, your electricity power will be disconnected tonight at 9:30 PM because your bill was not updated. Call officer at 9823756669.",SCAM,electricity_fraud,synthetic
+2,Fixed Deposit REF629903 in HDFC Bank matures on 20-Jan-27. Manage renewal via netbanking or branch.,SAFE,fd_renewal,synthetic
+3,"Dear consumer, your electricity power will be disconnected tonight at 9:30 PM because your bill was not updated. Call officer at 9866722344.",SCAM,electricity_fraud,synthetic
+4,"Payment of Rs. 4,500.00 received for FLIPKART bill ref #REF201414. Thank you for banking with ICICI Bank.",SAFE,bill_paid,synthetic
+5,"URGENT: Unauthorised txn of Rs. 12,500 attempted on your PNB card. Press link to cancel: http://pnb-alert-stop.top",SCAM,credit_limit,synthetic
+6,"Dear Customer, periodic KYC update is due for A/c ending 5741. Please visit your nearest branch or official mobile app.",SAFE,kyc_official,synthetic
+7,"Pre-approved Personal Loan of Rs. 750,000 at 0% interest! No CIBIL check, instant disbursal in 5 mins. Apply: http://fastcash-loan.in",SCAM,fake_loan,synthetic
+8,Your order #REF383060 from AMAZON is out for delivery today. Track inside the official app.,SAFE,delivery_update,synthetic
+9,Congratulations! You have Rs. 499 reward points expiring tonight. Redeem cash directly to your bank here: https://rewards-redeem-in.xyz,SCAM,reward_expiry,synthetic
+10,Your order #REF358607 from AIRTEL is out for delivery today. Track inside the official app.,SAFE,delivery_update,synthetic
+11,"Dear Customer, Your SBI account has been suspended due to incomplete KYC. Update immediately at http://sbi-kyc-verify.top to avoid permanent block.",SCAM,kyc_phishing,synthetic
+12,Fixed Deposit REF500156 in PNB matures on 20-Jan-27. Manage renewal via netbanking or branch.,SAFE,fd_renewal,synthetic
+13,"Pre-approved Personal Loan of Rs. 750,000 at 0% interest! No CIBIL check, instant disbursal in 5 mins. Apply: http://fastcash-loan.in",SCAM,fake_loan,synthetic
+14,"Rs. 2,999.00 credited to A/c **9317 via NEFT from MUTUAL FUND REDEMPTION. Avl Bal: Rs. 210,500.00. -PNB",SAFE,credit_alert,synthetic
+15,"Dear Customer, Your SBI account has been suspended due to incomplete KYC. Update immediately at http://sbi-kyc-verify.top to avoid permanent block.",SCAM,kyc_phishing,synthetic
+16,Your appointment with Apollo Clinic is confirmed for 05-Jan-27 at 10:30 AM. Ref #REF867460.,SAFE,appointment,synthetic
+17,"Income Tax Dept: Your refund of Rs. 12,500 is approved. Confirm bank IFSC & OTP at http://itax-refund-in.top",SCAM,tax_refund,synthetic
+18,Your appointment with City Diagnostics is confirmed for 05-Jan-27 at 10:30 AM. Ref #REF642717.,SAFE,appointment,synthetic
+19,ALERT: Your SBI app will be blocked today. Please update your PAN card details now by clicking: bit.ly/sbi-pan-upd26,SCAM,pan_expiry,synthetic
+20,Your appointment with Wellness Dental is confirmed for 05-Jan-27 at 10:30 AM. Ref #REF801474.,SAFE,appointment,synthetic
+21,TRAI Notice: Your SIM card will be deactivated in 24 hours. Verify Aadhaar at http://trai-sim-verify.in to prevent disruption.,SCAM,sim_swap,synthetic
+22,Payment of Rs. 499.00 received for FLIPKART bill ref #REF863587. Thank you for banking with PNB.,SAFE,bill_paid,synthetic
+23,India Post: Your parcel #IN69476001 is on hold due to unpaid customs duty of Rs. 120. Pay now: http://indiapost-fee.xyz,SCAM,customs_parcel,synthetic
+24,Your appointment with City Diagnostics is confirmed for 05-Jan-27 at 10:30 AM. Ref #REF526156.,SAFE,appointment,synthetic
+25,India Post: Your parcel #IN84593961 is on hold due to unpaid customs duty of Rs. 890. Pay now: http://indiapost-fee.xyz,SCAM,customs_parcel,synthetic
+26,Your order #REF707314 from SWIGGY is out for delivery today. Track inside the official app.,SAFE,delivery_update,synthetic
+27,ALERT: Your HDFC Bank app will be blocked today. Please update your PAN card details now by clicking: bit.ly/hdfc-pan-upd26,SCAM,pan_expiry,synthetic
+28,Fixed Deposit REF707040 in PNB matures on 20-Jan-27. Manage renewal via netbanking or branch.,SAFE,fd_renewal,synthetic
+29,"Pre-approved Personal Loan of Rs. 500,000 at 0% interest! No CIBIL check, instant disbursal in 5 mins. Apply: http://fastcash-loan.in",SCAM,fake_loan,synthetic
+30,Fixed Deposit REF751332 in Axis Bank matures on 20-Jan-27. Manage renewal via netbanking or branch.,SAFE,fd_renewal,synthetic
+31,"Dear consumer, your electricity power will be disconnected tonight at 9:30 PM because your bill was not updated. Call officer at 9868812137.",SCAM,electricity_fraud,synthetic
+32,"680097 is your OTP for online transaction of Rs. 2,999.00 at BESCOM. Valid for 10 mins. Do NOT share OTP. -PNB",SAFE,otp,synthetic
+33,India Post: Your parcel #IN22388090 is on hold due to unpaid customs duty of Rs. 890. Pay now: http://indiapost-fee.xyz,SCAM,customs_parcel,synthetic
+34,"Rs. 499.00 credited to A/c **3143 via NEFT from TAX REFUND CPC. Avl Bal: Rs. 18,420.00. -SBI",SAFE,credit_alert,synthetic
+35,"Dear Customer, Your Kotak Bank account has been suspended due to incomplete KYC. Update immediately at http://kotak-kyc-verify.top to avoid permanent block.",SCAM,kyc_phishing,synthetic
+36,"Dear Customer, periodic KYC update is due for A/c ending 6862. Please visit your nearest branch or official mobile app.",SAFE,kyc_official,synthetic
+37,"Dear Customer, Your Kotak Bank account has been suspended due to incomplete KYC. Update immediately at http://kotak-kyc-verify.top to avoid permanent block.",SCAM,kyc_phishing,synthetic
+38,"Dear Customer, periodic KYC update is due for A/c ending 1634. Please visit your nearest branch or official mobile app.",SAFE,kyc_official,synthetic
+39,"You have received a cashback of Rs. 2,499 from PhonePe! Click here and enter your UPI PIN to claim into your bank account.",SCAM,upi_refund,synthetic
+40,"Rs. 8,450.00 credited to A/c **1452 via NEFT from DIVIDEND CREDIT. Avl Bal: Rs. 210,500.00. -PNB",SAFE,credit_alert,synthetic
+41,"URGENT: Unauthorised txn of Rs. 8,450 attempted on your HDFC Bank card. Press link to cancel: http://hdfc-alert-stop.top",SCAM,credit_limit,synthetic
+42,Your order #REF945687 from BESCOM is out for delivery today. Track inside the official app.,SAFE,delivery_update,synthetic
+43,"Pre-approved Personal Loan of Rs. 750,000 at 0% interest! No CIBIL check, instant disbursal in 5 mins. Apply: http://fastcash-loan.in",SCAM,fake_loan,synthetic
+44,"e-Mandate of Rs. 8,450.00 registered on A/c **4143 for BESCOM. No action required if initiated by you.",SAFE,mandate_info,synthetic
+45,Income Tax Dept: Your refund of Rs. 499 is approved. Confirm bank IFSC & OTP at http://itax-refund-in.top,SCAM,tax_refund,synthetic
+46,"640490 is your OTP for online transaction of Rs. 2,499.00 at ZOMATO. Valid for 10 mins. Do NOT share OTP. -Axis Bank",SAFE,otp,synthetic
+47,"Dear Customer, Your ICICI Bank account has been suspended due to incomplete KYC. Update immediately at http://icici-kyc-verify.top to avoid permanent block.",SCAM,kyc_phishing,synthetic
+48,"e-Mandate of Rs. 8,450.00 registered on A/c **7291 for AMAZON. No action required if initiated by you.",SAFE,mandate_info,synthetic
+49,"Congratulations! You have Rs. 2,499 reward points expiring tonight. Redeem cash directly to your bank here: https://rewards-redeem-in.xyz",SCAM,reward_expiry,synthetic
+50,"Your PNB Credit Card XX9976 statement for Dec 2026 is generated. Total Due: Rs. 4,500.00. Due Date: 15-Jan-27.",SAFE,statement,synthetic
+51,India Post: Your parcel #IN41473195 is on hold due to unpaid customs duty of Rs. 490. Pay now: http://indiapost-fee.xyz,SCAM,customs_parcel,synthetic
+52,"Dear Customer, periodic KYC update is due for A/c ending 3267. Please visit your nearest branch or official mobile app.",SAFE,kyc_official,synthetic
+53,TRAI Notice: Your SIM card will be deactivated in 24 hours. Verify Aadhaar at http://trai-sim-verify.in to prevent disruption.,SCAM,sim_swap,synthetic
+54,Payment of Rs. 499.00 received for ZOMATO bill ref #REF106182. Thank you for banking with Kotak Bank.,SAFE,bill_paid,synthetic
+55,India Post: Your parcel #IN55114543 is on hold due to unpaid customs duty of Rs. 890. Pay now: http://indiapost-fee.xyz,SCAM,customs_parcel,synthetic
+56,"e-Mandate of Rs. 1,499.00 registered on A/c **9751 for AIRTEL. No action required if initiated by you.",SAFE,mandate_info,synthetic
+57,"Pre-approved Personal Loan of Rs. 1,000,000 at 0% interest! No CIBIL check, instant disbursal in 5 mins. Apply: http://fastcash-loan.in",SCAM,fake_loan,synthetic
+58,"120324 is your OTP for online transaction of Rs. 4,500.00 at DMART. Valid for 10 mins. Do NOT share OTP. -SBI",SAFE,otp,synthetic
+59,"Dear Customer, Your ICICI Bank account has been suspended due to incomplete KYC. Update immediately at http://icici-kyc-verify.top to avoid permanent block.",SCAM,kyc_phishing,synthetic
+60,"Rs. 1,250.00 credited to A/c **8619 via NEFT from MUTUAL FUND REDEMPTION. Avl Bal: Rs. 210,500.00. -Axis Bank",SAFE,credit_alert,synthetic
+61,TRAI Notice: Your SIM card will be deactivated in 24 hours. Verify Aadhaar at http://trai-sim-verify.in to prevent disruption.,SCAM,sim_swap,synthetic
+62,Your order #REF464069 from DMART is out for delivery today. Track inside the official app.,SAFE,delivery_update,synthetic
+63,TRAI Notice: Your SIM card will be deactivated in 24 hours. Verify Aadhaar at http://trai-sim-verify.in to prevent disruption.,SCAM,sim_swap,synthetic
+64,Fixed Deposit REF556732 in ICICI Bank matures on 20-Jan-27. Manage renewal via netbanking or branch.,SAFE,fd_renewal,synthetic
+65,"Dear Customer, Your SBI account has been suspended due to incomplete KYC. Update immediately at http://sbi-kyc-verify.top to avoid permanent block.",SCAM,kyc_phishing,synthetic
+66,"Rs. 4,500.00 credited to A/c **5581 via NEFT from MUTUAL FUND REDEMPTION. Avl Bal: Rs. 95,600.00. -ICICI Bank",SAFE,credit_alert,synthetic
+67,India Post: Your parcel #IN22489409 is on hold due to unpaid customs duty of Rs. 490. Pay now: http://indiapost-fee.xyz,SCAM,customs_parcel,synthetic
+68,Your order #REF596249 from AIRTEL is out for delivery today. Track inside the official app.,SAFE,delivery_update,synthetic
+69,ALERT: Your SBI app will be blocked today. Please update your PAN card details now by clicking: bit.ly/sbi-pan-upd26,SCAM,pan_expiry,synthetic
+70,"Rs. 2,499.00 credited to A/c **9595 via NEFT from MUTUAL FUND REDEMPTION. Avl Bal: Rs. 134,200.00. -ICICI Bank",SAFE,credit_alert,synthetic
+71,"URGENT: Unauthorised txn of Rs. 4,500 attempted on your ICICI Bank card. Press link to cancel: http://icici-alert-stop.top",SCAM,credit_limit,synthetic
+72,Fixed Deposit REF112861 in Kotak Bank matures on 20-Jan-27. Manage renewal via netbanking or branch.,SAFE,fd_renewal,synthetic
+73,ALERT: Your SBI app will be blocked today. Please update your PAN card details now by clicking: bit.ly/sbi-pan-upd26,SCAM,pan_expiry,synthetic
+74,"901577 is your OTP for online transaction of Rs. 1,499.00 at AIRTEL. Valid for 10 mins. Do NOT share OTP. -ICICI Bank",SAFE,otp,synthetic
+75,TRAI Notice: Your SIM card will be deactivated in 24 hours. Verify Aadhaar at http://trai-sim-verify.in to prevent disruption.,SCAM,sim_swap,synthetic
+76,"Your ICICI Bank Credit Card XX3573 statement for Dec 2026 is generated. Total Due: Rs. 2,499.00. Due Date: 15-Jan-27.",SAFE,statement,synthetic
+77,"Congratulations! You have Rs. 12,500 reward points expiring tonight. Redeem cash directly to your bank here: https://rewards-redeem-in.xyz",SCAM,reward_expiry,synthetic
+78,Your order #REF220351 from AMAZON is out for delivery today. Track inside the official app.,SAFE,delivery_update,synthetic
+79,"Income Tax Dept: Your refund of Rs. 1,250 is approved. Confirm bank IFSC & OTP at http://itax-refund-in.top",SCAM,tax_refund,synthetic
+80,Your appointment with Wellness Dental is confirmed for 05-Jan-27 at 10:30 AM. Ref #REF666211.,SAFE,appointment,synthetic
+81,"Congratulations! You have Rs. 4,500 reward points expiring tonight. Redeem cash directly to your bank here: https://rewards-redeem-in.xyz",SCAM,reward_expiry,synthetic
+82,Fixed Deposit REF290305 in ICICI Bank matures on 20-Jan-27. Manage renewal via netbanking or branch.,SAFE,fd_renewal,synthetic
+83,ALERT: Your Axis Bank app will be blocked today. Please update your PAN card details now by clicking: bit.ly/axis-pan-upd26,SCAM,pan_expiry,synthetic
+84,"Payment of Rs. 8,450.00 received for ZOMATO bill ref #REF192337. Thank you for banking with SBI.",SAFE,bill_paid,synthetic
+85,Congratulations! You have Rs. 499 reward points expiring tonight. Redeem cash directly to your bank here: https://rewards-redeem-in.xyz,SCAM,reward_expiry,synthetic
+86,"Your PNB Credit Card XX5375 statement for Dec 2026 is generated. Total Due: Rs. 12,500.00. Due Date: 15-Jan-27.",SAFE,statement,synthetic
+87,TRAI Notice: Your SIM card will be deactivated in 24 hours. Verify Aadhaar at http://trai-sim-verify.in to prevent disruption.,SCAM,sim_swap,synthetic
+88,"Rs. 1,499.00 credited to A/c **9337 via NEFT from TAX REFUND CPC. Avl Bal: Rs. 134,200.00. -HDFC Bank",SAFE,credit_alert,synthetic
+89,"Income Tax Dept: Your refund of Rs. 12,500 is approved. Confirm bank IFSC & OTP at http://itax-refund-in.top",SCAM,tax_refund,synthetic
+90,"Rs. 4,500.00 credited to A/c **1042 via NEFT from TAX REFUND CPC. Avl Bal: Rs. 210,500.00. -Axis Bank",SAFE,credit_alert,synthetic
+91,India Post: Your parcel #IN42051937 is on hold due to unpaid customs duty of Rs. 890. Pay now: http://indiapost-fee.xyz,SCAM,customs_parcel,synthetic
+92,"e-Mandate of Rs. 8,450.00 registered on A/c **8749 for DMART. No action required if initiated by you.",SAFE,mandate_info,synthetic
+93,India Post: Your parcel #IN12059919 is on hold due to unpaid customs duty of Rs. 250. Pay now: http://indiapost-fee.xyz,SCAM,customs_parcel,synthetic
+94,Fixed Deposit REF455007 in Axis Bank matures on 20-Jan-27. Manage renewal via netbanking or branch.,SAFE,fd_renewal,synthetic
+95,"Income Tax Dept: Your refund of Rs. 8,450 is approved. Confirm bank IFSC & OTP at http://itax-refund-in.top",SCAM,tax_refund,synthetic
+96,"Your ICICI Bank Credit Card XX2646 statement for Dec 2026 is generated. Total Due: Rs. 1,250.00. Due Date: 15-Jan-27.",SAFE,statement,synthetic
+97,"Dear consumer, your electricity power will be disconnected tonight at 9:30 PM because your bill was not updated. Call officer at 9842775624.",SCAM,electricity_fraud,synthetic
+98,Fixed Deposit REF621841 in ICICI Bank matures on 20-Jan-27. Manage renewal via netbanking or branch.,SAFE,fd_renewal,synthetic
+99,"URGENT: Unauthorised txn of Rs. 2,999 attempted on your Axis Bank card. Press link to cancel: http://axis-alert-stop.top",SCAM,credit_limit,synthetic
+100,"Rs. 2,999.00 credited to A/c **8484 via NEFT from TAX REFUND CPC. Avl Bal: Rs. 134,200.00. -Kotak Bank",SAFE,credit_alert,synthetic
+101,"Pre-approved Personal Loan of Rs. 750,000 at 0% interest! No CIBIL check, instant disbursal in 5 mins. Apply: http://fastcash-loan.in",SCAM,fake_loan,synthetic
+102,"Dear Customer, periodic KYC update is due for A/c ending 5689. Please visit your nearest branch or official mobile app.",SAFE,kyc_official,synthetic
+103,ALERT: Your PNB app will be blocked today. Please update your PAN card details now by clicking: bit.ly/pnb-pan-upd26,SCAM,pan_expiry,synthetic
+104,"e-Mandate of Rs. 4,500.00 registered on A/c **5835 for AMAZON. No action required if initiated by you.",SAFE,mandate_info,synthetic
+105,"Pre-approved Personal Loan of Rs. 750,000 at 0% interest! No CIBIL check, instant disbursal in 5 mins. Apply: http://fastcash-loan.in",SCAM,fake_loan,synthetic
+106,"e-Mandate of Rs. 2,499.00 registered on A/c **2479 for SWIGGY. No action required if initiated by you.",SAFE,mandate_info,synthetic
+107,"Congratulations! You have Rs. 2,999 reward points expiring tonight. Redeem cash directly to your bank here: https://rewards-redeem-in.xyz",SCAM,reward_expiry,synthetic
+108,"e-Mandate of Rs. 2,499.00 registered on A/c **5951 for SWIGGY. No action required if initiated by you.",SAFE,mandate_info,synthetic
+109,"Dear consumer, your electricity power will be disconnected tonight at 9:30 PM because your bill was not updated. Call officer at 9862163160.",SCAM,electricity_fraud,synthetic
+110,"e-Mandate of Rs. 1,499.00 registered on A/c **9017 for ZOMATO. No action required if initiated by you.",SAFE,mandate_info,synthetic
+111,"You have received a cashback of Rs. 12,500 from Paytm! Click here and enter your UPI PIN to claim into your bank account.",SCAM,upi_refund,synthetic
+112,"Dear Customer, periodic KYC update is due for A/c ending 2501. Please visit your nearest branch or official mobile app.",SAFE,kyc_official,synthetic
+113,"URGENT: Unauthorised txn of Rs. 2,499 attempted on your SBI card. Press link to cancel: http://sbi-alert-stop.top",SCAM,credit_limit,synthetic
+114,"Rs. 499.00 credited to A/c **3129 via NEFT from EMPLOYER PAYROLL. Avl Bal: Rs. 95,600.00. -ICICI Bank",SAFE,credit_alert,synthetic
+115,"Dear consumer, your electricity power will be disconnected tonight at 9:30 PM because your bill was not updated. Call officer at 9845617024.",SCAM,electricity_fraud,synthetic
+116,"Payment of Rs. 1,250.00 received for AIRTEL bill ref #REF915809. Thank you for banking with Kotak Bank.",SAFE,bill_paid,synthetic
+117,India Post: Your parcel #IN18163847 is on hold due to unpaid customs duty of Rs. 890. Pay now: http://indiapost-fee.xyz,SCAM,customs_parcel,synthetic
+118,"737846 is your OTP for online transaction of Rs. 8,450.00 at ZOMATO. Valid for 10 mins. Do NOT share OTP. -Axis Bank",SAFE,otp,synthetic
+119,"URGENT: Unauthorised txn of Rs. 2,999 attempted on your ICICI Bank card. Press link to cancel: http://icici-alert-stop.top",SCAM,credit_limit,synthetic
+120,"Dear Customer, periodic KYC update is due for A/c ending 8046. Please visit your nearest branch or official mobile app.",SAFE,kyc_official,synthetic
+121,"Pre-approved Personal Loan of Rs. 1,000,000 at 0% interest! No CIBIL check, instant disbursal in 5 mins. Apply: http://fastcash-loan.in",SCAM,fake_loan,synthetic
+122,"Payment of Rs. 1,250.00 received for FLIPKART bill ref #REF880758. Thank you for banking with HDFC Bank.",SAFE,bill_paid,synthetic
+123,"Dear Customer, Your PNB account has been suspended due to incomplete KYC. Update immediately at http://pnb-kyc-verify.top to avoid permanent block.",SCAM,kyc_phishing,synthetic
+124,"986438 is your OTP for online transaction of Rs. 2,499.00 at ZOMATO. Valid for 10 mins. Do NOT share OTP. -Kotak Bank",SAFE,otp,synthetic
+125,"Dear consumer, your electricity power will be disconnected tonight at 9:30 PM because your bill was not updated. Call officer at 9846677730.",SCAM,electricity_fraud,synthetic
+126,"Rs. 1,499.00 debited from A/c **2140 on 30-Dec-26 via UPI to SWIGGY. Available Bal: Rs. 42,310.50. -HDFC Bank",SAFE,txn_alert,synthetic
+127,"You have received a cashback of Rs. 12,500 from PhonePe! Click here and enter your UPI PIN to claim into your bank account.",SCAM,upi_refund,synthetic
+128,e-Mandate of Rs. 499.00 registered on A/c **8259 for DMART. No action required if initiated by you.,SAFE,mandate_info,synthetic
+129,ALERT: Your SBI app will be blocked today. Please update your PAN card details now by clicking: bit.ly/sbi-pan-upd26,SCAM,pan_expiry,synthetic
+130,"Rs. 2,499.00 credited to A/c **1125 via NEFT from MUTUAL FUND REDEMPTION. Avl Bal: Rs. 134,200.00. -HDFC Bank",SAFE,credit_alert,synthetic
+131,TRAI Notice: Your SIM card will be deactivated in 24 hours. Verify Aadhaar at http://trai-sim-verify.in to prevent disruption.,SCAM,sim_swap,synthetic
+132,"Rs. 4,500.00 debited from A/c **1693 on 30-Dec-26 via UPI to DMART. Available Bal: Rs. 18,420.50. -Kotak Bank",SAFE,txn_alert,synthetic
+133,"Dear Customer, Your Kotak Bank account has been suspended due to incomplete KYC. Update immediately at http://kotak-kyc-verify.top to avoid permanent block.",SCAM,kyc_phishing,synthetic
+134,"e-Mandate of Rs. 4,500.00 registered on A/c **2734 for AIRTEL. No action required if initiated by you.",SAFE,mandate_info,synthetic
+135,"URGENT: Unauthorised txn of Rs. 4,500 attempted on your SBI card. Press link to cancel: http://sbi-alert-stop.top",SCAM,credit_limit,synthetic
+136,"Rs. 4,500.00 credited to A/c **2684 via NEFT from MUTUAL FUND REDEMPTION. Avl Bal: Rs. 42,310.00. -SBI",SAFE,credit_alert,synthetic
+137,"You have received a cashback of Rs. 12,500 from BHIM! Click here and enter your UPI PIN to claim into your bank account.",SCAM,upi_refund,synthetic
+138,"584172 is your OTP for online transaction of Rs. 2,999.00 at ZOMATO. Valid for 10 mins. Do NOT share OTP. -Axis Bank",SAFE,otp,synthetic
+139,"Income Tax Dept: Your refund of Rs. 4,500 is approved. Confirm bank IFSC & OTP at http://itax-refund-in.top",SCAM,tax_refund,synthetic
+140,"Rs. 2,499.00 debited from A/c **9214 on 30-Dec-26 via UPI to DMART. Available Bal: Rs. 95,600.50. -Axis Bank",SAFE,txn_alert,synthetic
+141,"URGENT: Unauthorised txn of Rs. 1,499 attempted on your Kotak Bank card. Press link to cancel: http://kotak-alert-stop.top",SCAM,credit_limit,synthetic
+142,"Payment of Rs. 8,450.00 received for SWIGGY bill ref #REF927564. Thank you for banking with SBI.",SAFE,bill_paid,synthetic
+143,"Income Tax Dept: Your refund of Rs. 2,999 is approved. Confirm bank IFSC & OTP at http://itax-refund-in.top",SCAM,tax_refund,synthetic
+144,"e-Mandate of Rs. 8,450.00 registered on A/c **6072 for BESCOM. No action required if initiated by you.",SAFE,mandate_info,synthetic
+145,"Pre-approved Personal Loan of Rs. 750,000 at 0% interest! No CIBIL check, instant disbursal in 5 mins. Apply: http://fastcash-loan.in",SCAM,fake_loan,synthetic
+146,"908320 is your OTP for online transaction of Rs. 2,499.00 at AIRTEL. Valid for 10 mins. Do NOT share OTP. -ICICI Bank",SAFE,otp,synthetic
+147,"Dear consumer, your electricity power will be disconnected tonight at 9:30 PM because your bill was not updated. Call officer at 9893851247.",SCAM,electricity_fraud,synthetic
+148,Your appointment with Dr. Mehta Eye Care is confirmed for 05-Jan-27 at 10:30 AM. Ref #REF888939.,SAFE,appointment,synthetic
+149,"Pre-approved Personal Loan of Rs. 1,000,000 at 0% interest! No CIBIL check, instant disbursal in 5 mins. Apply: http://fastcash-loan.in",SCAM,fake_loan,synthetic
+150,Your order #REF489244 from SWIGGY is out for delivery today. Track inside the official app.,SAFE,delivery_update,synthetic
+151,TRAI Notice: Your SIM card will be deactivated in 24 hours. Verify Aadhaar at http://trai-sim-verify.in to prevent disruption.,SCAM,sim_swap,synthetic
+152,"Dear Customer, periodic KYC update is due for A/c ending 9224. Please visit your nearest branch or official mobile app.",SAFE,kyc_official,synthetic
+153,"Dear Customer, Your HDFC Bank account has been suspended due to incomplete KYC. Update immediately at http://hdfc-kyc-verify.top to avoid permanent block.",SCAM,kyc_phishing,synthetic
+154,Your Axis Bank Credit Card XX5193 statement for Dec 2026 is generated. Total Due: Rs. 499.00. Due Date: 15-Jan-27.,SAFE,statement,synthetic
+155,TRAI Notice: Your SIM card will be deactivated in 24 hours. Verify Aadhaar at http://trai-sim-verify.in to prevent disruption.,SCAM,sim_swap,synthetic
+156,e-Mandate of Rs. 499.00 registered on A/c **3352 for SWIGGY. No action required if initiated by you.,SAFE,mandate_info,synthetic
+157,ALERT: Your Kotak Bank app will be blocked today. Please update your PAN card details now by clicking: bit.ly/kotak-pan-upd26,SCAM,pan_expiry,synthetic
+158,"352838 is your OTP for online transaction of Rs. 8,450.00 at ZOMATO. Valid for 10 mins. Do NOT share OTP. -HDFC Bank",SAFE,otp,synthetic
+159,India Post: Your parcel #IN28099607 is on hold due to unpaid customs duty of Rs. 120. Pay now: http://indiapost-fee.xyz,SCAM,customs_parcel,synthetic
+160,"Dear Customer, periodic KYC update is due for A/c ending 4302. Please visit your nearest branch or official mobile app.",SAFE,kyc_official,synthetic
+161,"You have received a cashback of Rs. 12,500 from Paytm! Click here and enter your UPI PIN to claim into your bank account.",SCAM,upi_refund,synthetic
+162,"Your SBI Credit Card XX7334 statement for Dec 2026 is generated. Total Due: Rs. 8,450.00. Due Date: 15-Jan-27.",SAFE,statement,synthetic
+163,"Income Tax Dept: Your refund of Rs. 2,999 is approved. Confirm bank IFSC & OTP at http://itax-refund-in.top",SCAM,tax_refund,synthetic
+164,"e-Mandate of Rs. 4,500.00 registered on A/c **8305 for AMAZON. No action required if initiated by you.",SAFE,mandate_info,synthetic
+165,"Dear Customer, Your Axis Bank account has been suspended due to incomplete KYC. Update immediately at http://axis-kyc-verify.top to avoid permanent block.",SCAM,kyc_phishing,synthetic
+166,"916332 is your OTP for online transaction of Rs. 1,499.00 at AMAZON. Valid for 10 mins. Do NOT share OTP. -HDFC Bank",SAFE,otp,synthetic
+167,You have received a cashback of Rs. 499 from PhonePe! Click here and enter your UPI PIN to claim into your bank account.,SCAM,upi_refund,synthetic
+168,"871411 is your OTP for online transaction of Rs. 4,500.00 at SWIGGY. Valid for 10 mins. Do NOT share OTP. -Kotak Bank",SAFE,otp,synthetic
+169,"Pre-approved Personal Loan of Rs. 200,000 at 0% interest! No CIBIL check, instant disbursal in 5 mins. Apply: http://fastcash-loan.in",SCAM,fake_loan,synthetic
+170,"281043 is your OTP for online transaction of Rs. 12,500.00 at DMART. Valid for 10 mins. Do NOT share OTP. -PNB",SAFE,otp,synthetic
+171,"Pre-approved Personal Loan of Rs. 200,000 at 0% interest! No CIBIL check, instant disbursal in 5 mins. Apply: http://fastcash-loan.in",SCAM,fake_loan,synthetic
+172,"Payment of Rs. 2,499.00 received for AIRTEL bill ref #REF127560. Thank you for banking with HDFC Bank.",SAFE,bill_paid,synthetic
+173,TRAI Notice: Your SIM card will be deactivated in 24 hours. Verify Aadhaar at http://trai-sim-verify.in to prevent disruption.,SCAM,sim_swap,synthetic
+174,Your order #REF813145 from ZOMATO is out for delivery today. Track inside the official app.,SAFE,delivery_update,synthetic
+175,"Dear consumer, your electricity power will be disconnected tonight at 9:30 PM because your bill was not updated. Call officer at 9853306792.",SCAM,electricity_fraud,synthetic
+176,"Rs. 2,999.00 credited to A/c **3050 via NEFT from EMPLOYER PAYROLL. Avl Bal: Rs. 42,310.00. -HDFC Bank",SAFE,credit_alert,synthetic
+177,"Dear Customer, Your Kotak Bank account has been suspended due to incomplete KYC. Update immediately at http://kotak-kyc-verify.top to avoid permanent block.",SCAM,kyc_phishing,synthetic
+178,Your order #REF622230 from ZOMATO is out for delivery today. Track inside the official app.,SAFE,delivery_update,synthetic
+179,"Dear Customer, Your ICICI Bank account has been suspended due to incomplete KYC. Update immediately at http://icici-kyc-verify.top to avoid permanent block.",SCAM,kyc_phishing,synthetic
+180,"Payment of Rs. 2,499.00 received for BESCOM bill ref #REF853258. Thank you for banking with Axis Bank.",SAFE,bill_paid,synthetic
+181,"Pre-approved Personal Loan of Rs. 500,000 at 0% interest! No CIBIL check, instant disbursal in 5 mins. Apply: http://fastcash-loan.in",SCAM,fake_loan,synthetic
+182,"Payment of Rs. 2,999.00 received for AIRTEL bill ref #REF267457. Thank you for banking with HDFC Bank.",SAFE,bill_paid,synthetic
+183,India Post: Your parcel #IN62780072 is on hold due to unpaid customs duty of Rs. 890. Pay now: http://indiapost-fee.xyz,SCAM,customs_parcel,synthetic
+184,"Rs. 2,499.00 credited to A/c **1797 via NEFT from TAX REFUND CPC. Avl Bal: Rs. 210,500.00. -ICICI Bank",SAFE,credit_alert,synthetic
+185,You have received a cashback of Rs. 499 from Paytm! Click here and enter your UPI PIN to claim into your bank account.,SCAM,upi_refund,synthetic
+186,Your order #REF505116 from DMART is out for delivery today. Track inside the official app.,SAFE,delivery_update,synthetic
+187,"You have received a cashback of Rs. 1,250 from GPay! Click here and enter your UPI PIN to claim into your bank account.",SCAM,upi_refund,synthetic
+188,Payment of Rs. 499.00 received for FLIPKART bill ref #REF848255. Thank you for banking with Kotak Bank.,SAFE,bill_paid,synthetic
+189,"Income Tax Dept: Your refund of Rs. 1,499 is approved. Confirm bank IFSC & OTP at http://itax-refund-in.top",SCAM,tax_refund,synthetic
+190,"712056 is your OTP for online transaction of Rs. 2,999.00 at DMART. Valid for 10 mins. Do NOT share OTP. -PNB",SAFE,otp,synthetic
+191,India Post: Your parcel #IN29834119 is on hold due to unpaid customs duty of Rs. 250. Pay now: http://indiapost-fee.xyz,SCAM,customs_parcel,synthetic
+192,"e-Mandate of Rs. 1,250.00 registered on A/c **8225 for AMAZON. No action required if initiated by you.",SAFE,mandate_info,synthetic
+193,"URGENT: Unauthorised txn of Rs. 12,500 attempted on your Kotak Bank card. Press link to cancel: http://kotak-alert-stop.top",SCAM,credit_limit,synthetic
+194,"Rs. 1,499.00 credited to A/c **9950 via NEFT from MUTUAL FUND REDEMPTION. Avl Bal: Rs. 134,200.00. -SBI",SAFE,credit_alert,synthetic
+195,"Congratulations! You have Rs. 2,999 reward points expiring tonight. Redeem cash directly to your bank here: https://rewards-redeem-in.xyz",SCAM,reward_expiry,synthetic
+196,"e-Mandate of Rs. 2,999.00 registered on A/c **9899 for FLIPKART. No action required if initiated by you.",SAFE,mandate_info,synthetic
+197,"Pre-approved Personal Loan of Rs. 750,000 at 0% interest! No CIBIL check, instant disbursal in 5 mins. Apply: http://fastcash-loan.in",SCAM,fake_loan,synthetic
+198,"Rs. 2,999.00 debited from A/c **4920 on 30-Dec-26 via UPI to BESCOM. Available Bal: Rs. 42,310.50. -Kotak Bank",SAFE,txn_alert,synthetic
+199,"Dear consumer, your electricity power will be disconnected tonight at 9:30 PM because your bill was not updated. Call officer at 9810695441.",SCAM,electricity_fraud,synthetic
+200,"Rs. 2,499.00 debited from A/c **5676 on 30-Dec-26 via UPI to FLIPKART. Available Bal: Rs. 95,600.50. -Axis Bank",SAFE,txn_alert,synthetic
